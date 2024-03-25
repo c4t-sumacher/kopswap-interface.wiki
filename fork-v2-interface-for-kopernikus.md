@@ -1,6 +1,6 @@
+## git clone Uniswap interface
 ```
-git remote add upstream https://github.com/Uniswap/interface.git
-git fetch upstream
+git clone https://github.com/Uniswap/interface.git
 git checkout v2.6.4
 ```
 ## src/constants/index.ts
